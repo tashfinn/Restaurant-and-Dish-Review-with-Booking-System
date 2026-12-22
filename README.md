@@ -2,7 +2,7 @@
 
 Welcome to the **Restaurant and Dish Review with Booking System** project! 
 
-This repository contains the project for CSE302.
+This repository contains the project report.
 
 ## Project Overview
 
@@ -13,7 +13,7 @@ This project is designed to provide a platform for:
 ## Documentation
 
 For a detailed overview of the system architecture, features, and technical details, please refer to the project report:
-- [CSE302 Project Report.pdf](./CSE302%20Project%20Report.pdf)
+- [Project Report.pdf](./Project%20Report.pdf)
 
 ## Setup and Installation
 
